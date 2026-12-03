@@ -38,7 +38,7 @@ I'm Alexander, a DevOps and Software Engineer 🦊
 
 ## Pet projects:
 
-🐄 [Macos Permissons Auditor](https://github.com/karpulix/macos-permission-auditor) \
+🐄 [MacOS Permissons Auditor](https://github.com/karpulix/macos-permission-auditor) \
 ⚡️ [Telescroll](https://telescroll.me) \
 🔥 [Burnotes](https://burnotes.com) ([GitHub](https://github.com/karpulix/burnotes)) \
 🧠 [ai-cli](https://github.com/karpulix/ai-cli) \
