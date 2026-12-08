@@ -39,7 +39,7 @@ I'm Alexander, a DevOps and Software Engineer 🦊
 
 ### Website
 
-[karpov.cloud](https://karpov.cloud/)
+☁️ [karpov.cloud](https://karpov.cloud/)
 
 ### Pet projects
 
