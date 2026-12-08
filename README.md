@@ -37,11 +37,11 @@ I'm Alexander, a DevOps and Software Engineer 🦊
 <a href="https://karpov.short.gy/telegram"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 
 
-## Personal website
+### Website
 
-☁️ Personal Website: [karpov.cloud](https://karpov.cloud/)
+[karpov.cloud](https://karpov.cloud/)
 
-## Pet projects
+### Pet projects
 
 🐄 [MacOS Permissons Auditor](https://github.com/karpulix/macos-permission-auditor) \
 ⚡️ [Telescroll](https://telescroll.me) \
